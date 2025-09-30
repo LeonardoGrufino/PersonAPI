@@ -1,0 +1,4 @@
+﻿namespace Person.Models
+{
+    public record PersonRequest(string Name , string password, int CPF);
+}
